@@ -1,0 +1,76 @@
+{
+ "sortId": "top-playing-now",
+ "contentType": "Games",
+ "games": [
+  {
+   "universeId": 10774764208,
+   "rootPlaceId": 127888232241302,
+   "name": "Anime Pixel Legends",
+   "playerCount": 650568,
+   "totalUpVotes": 122117,
+   "totalDownVotes": 8671,
+   "isSponsored": false,
+   "nativeAdData": "",
+   "minimumAge": 0,
+   "ageRecommendationDisplayName": "Maturity: Minimal",
+   "contentMaturity": "minimal",
+   "genreL1": "RPG"
+  },
+  {
+   "universeId": 111,
+   "rootPlaceId": 127888232241302,
+   "name": "Fake Sponsored (synthetic)",
+   "playerCount": 650568,
+   "totalUpVotes": 122117,
+   "totalDownVotes": 8671,
+   "isSponsored": true,
+   "nativeAdData": "",
+   "minimumAge": 0,
+   "ageRecommendationDisplayName": "Maturity: Minimal",
+   "contentMaturity": "minimal",
+   "genreL1": "RPG"
+  },
+  {
+   "universeId": 10563114921,
+   "rootPlaceId": 107778070777162,
+   "name": "Steal An Egg",
+   "playerCount": 489314,
+   "totalUpVotes": 4524358,
+   "totalDownVotes": 439600,
+   "isSponsored": false,
+   "nativeAdData": "",
+   "minimumAge": 0,
+   "ageRecommendationDisplayName": "Maturity: Minimal",
+   "contentMaturity": "minimal",
+   "genreL1": "Simulation"
+  },
+  {
+   "universeId": 10563114921,
+   "rootPlaceId": 107778070777162,
+   "name": "Steal An Egg",
+   "playerCount": 489314,
+   "totalUpVotes": 4524358,
+   "totalDownVotes": 439600,
+   "isSponsored": false,
+   "nativeAdData": "",
+   "minimumAge": 0,
+   "ageRecommendationDisplayName": "Maturity: Minimal",
+   "contentMaturity": "minimal",
+   "genreL1": "Simulation"
+  },
+  {
+   "universeId": 383310974,
+   "rootPlaceId": 920587237,
+   "name": "[DAY 13 🎁] Adopt Me!",
+   "playerCount": 467539,
+   "totalUpVotes": 9712704,
+   "totalDownVotes": 1519501,
+   "isSponsored": false,
+   "nativeAdData": "",
+   "minimumAge": 0,
+   "ageRecommendationDisplayName": "Maturity: Minimal",
+   "contentMaturity": "minimal",
+   "genreL1": "Roleplay & Avatar Sim"
+  }
+ ]
+}
